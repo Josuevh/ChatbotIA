@@ -1,0 +1,12 @@
+# Archivos de Python
+__pycache__/
+*.py[cod]
+
+# Entorno Virtual (¡Muy importante!)
+venv/
+env/
+.env
+
+# Archivos de sistema y VS Code
+.vscode/
+.DS_Store

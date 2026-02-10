@@ -1,0 +1,43 @@
+MANUAL DE SOPORTE TÉCNICO - INNOTREV (Versión 2025)
+====================================================
+
+OBJETIVO Y ESTRATEGIA
+El objetivo es garantizar servicios rápidos y precisos usando Zoho Assist, WhatsApp Empresarial y correo corporativo.
+Estrategia: Centralización digital y documentación estandarizada en Zoho Bookings.
+
+POLÍTICAS OBLIGATORIAS (REGLAS DE ORO)
+1. Autorización: Solo personal certificado puede acceder a equipos remotos.
+2. Registro: Todo servicio debe registrarse en Zoho Assist para trazabilidad.
+3. Pagos: Ningún servicio con costo se libera sin validación previa del área de Finanzas.
+4. Privacidad: Prohibido manipular archivos del cliente sin permiso explícito.
+5. Escalamiento: Si no se resuelve en la primera sesión, documentar y escalar a nivel 2.
+
+PROCEDIMIENTOS CLAVE (FLUJO DE TRABAJO)
+Fase 1: Creación de Cita
+- Validar datos del cliente y agente comercial.
+- El cliente debe confirmar aceptación del soporte.
+
+Fase 2: Diagnóstico Remoto
+- Conexión vía Zoho Assist.
+- Análisis del problema y documentación de hallazgos.
+- Enviar reporte de diagnóstico al agente comercial (con copia a Samuel Huerta y Jorge Treviño).
+
+Fase 3: Autorización y Ejecución
+- ESPERAR confirmación de pago de Finanzas.
+- Realizar la intervención técnica documentando cada paso.
+- Actualizar estatus: Diagnóstico -> Reparación -> Cerrado.
+
+Fase 4: Cierre y Retroalimentación
+- Confirmar con el cliente que el equipo funciona ("¿Quedó resuelto?").
+- Registrar fecha de cierre y observaciones finales.
+
+ATENCIÓN AL CLIENTE
+- Respuesta inicial: Antes de 2 horas.
+- Comunicación: Empática, clara y sin tecnicismos innecesarios.
+- No prometer tiempos irreales.
+- Despedida: Siempre validar la satisfacción del usuario antes de cortar.
+
+CÓDIGO DE IMAGEN
+- Usar logo oficial de Innotrev en perfiles (WhatsApp/Zoho).
+- Firma de correo estandarizada con cargo y logo.
+- En videollamadas: Portar camisa oficial o usar fondo virtual corporativo.
